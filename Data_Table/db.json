@@ -1,0 +1,36 @@
+{
+  "products": [
+    { "id": 1, "title": "Men Cotton Shirt", "category": "men", "price": 1299, "image": "http://localhost:5000/images/men-shirt.jpg", "description": "Premium cotton formal shirt" },
+    { "id": 2, "title": "Men Blue Jeans", "category": "men", "price": 1999, "image": "http://localhost:5000/images/Men Blue Jeans.jpg", "description": "Slim fit blue jeans" },
+    { "id": 3, "title": "Men Winter Jacket", "category": "men", "price": 3499, "image": "http://localhost:5000/images/Men Winter Jacket.jpg", "description": "Warm stylish jacket" },
+    { "id": 4, "title": "Men Sports Shoes", "category": "men", "price": 2999, "image": "http://localhost:5000/images/Men Sports Shoes.jpg", "description": "Comfortable sports shoes" },
+    { "id": 5, "title": "Men Wrist Watch", "category": "men", "price": 1599, "image": "http://localhost:5000/images/Men Wrist Watch.jpg", "description": "Stylish analog watch" },
+    { "id": 6, "title": "Men Casual T-Shirt", "category": "men", "price": 799, "image": "http://localhost:5000/images/Men Casual T-Shirt.jpg", "description": "Soft cotton t-shirt" },
+    { "id": 7, "title": "Men Hoodie", "category": "men", "price": 2199, "image": "http://localhost:5000/images/Men Hoodie.jpg", "description": "Trendy hoodie wear" },
+    { "id": 8, "title": "Men Sneakers", "category": "men", "price": 2799, "image": "http://localhost:5000/images/Men Sneakers.jpg", "description": "Street style sneakers" },
+    { "id": 9, "title": "Men Formal Shoes", "category": "men", "price": 2599, "image": "http://localhost:5000/images/Men Formal Shoe.jpg", "description": "Office formal shoes" },
+    { "id": 10, "title": "Men Cap", "category": "men", "price": 499, "image": "http://localhost:5000/images/Men Cap.jpg", "description": "Stylish casual cap" },
+
+    { "id": 11, "title": "Women Summer Dress", "category": "women", "price": 1899, "image": "http://localhost:5000/images/Women Summer Dress.jpg", "description": "Elegant summer dress" },
+    { "id": 12, "title": "Women Casual Top", "category": "women", "price": 999, "image": "http://localhost:5000/images/Women Casual Top.jpg", "description": "Comfortable casual top" },
+    { "id": 13, "title": "Women Skinny Jeans", "category": "women", "price": 2199, "image": "http://localhost:5000/images/Women Skinny Jeans.jpg", "description": "Stylish skinny jeans" },
+    { "id": 14, "title": "Women Heels", "category": "women", "price": 2499, "image": "http://localhost:5000/images/Women Heels.jpg", "description": "Party wear heels" },
+    { "id": 15, "title": "Women Handbag", "category": "women", "price": 2799, "image": "http://localhost:5000/images/Women Handbag.jpg", "description": "Premium leather handbag" },
+    { "id": 16, "title": "Women Skirt", "category": "women", "price": 1399, "image": "http://localhost:5000/images/Women Skirt.jpg", "description": "Trendy skirt wear" },
+    { "id": 17, "title": "Women Sandals", "category": "women", "price": 1899, "image": "http://localhost:5000/images/Women Sandals.jpg", "description": "Comfort sandals" },
+    { "id": 18, "title": "Women Watch", "category": "women", "price": 1699, "image": "http://localhost:5000/images/Women Watch.jpg", "description": "Stylish wrist watch" },
+    { "id": 19, "title": "Women Jacket", "category": "women", "price": 3299, "image": "http://localhost:5000/images/Women Jacket.jpg", "description": "Winter fashion jacket" },
+    { "id": 20, "title": "Women Kurti", "category": "women", "price": 1499, "image": "http://localhost:5000/images/Women Kurti.jpg", "description": "Traditional kurti wear" },
+
+    { "id": 21, "title": "Kids T-Shirt", "category": "kids", "price": 599, "image": "http://localhost:5000/images/Kids T-Shirt.jpg", "description": "Soft cotton kids t-shirt" },
+    { "id": 22, "title": "Kids Shoes", "category": "kids", "price": 1499, "image": "http://localhost:5000/images/Kids Shoes.jpg", "description": "Comfortable kids shoes" },
+    { "id": 23, "title": "Kids Frock", "category": "kids", "price": 1299, "image": "http://localhost:5000/images/Kids Frock.jpg", "description": "Cute party frock" },
+    { "id": 24, "title": "Kids Jeans", "category": "kids", "price": 999, "image": "http://localhost:5000/images/Kids Jeans.jpg", "description": "Stylish kids jeans" },
+    { "id": 25, "title": "Kids Jacket", "category": "kids", "price": 1999, "image": "http://localhost:5000/images/Kids Jacket.jpg", "description": "Warm kids jacket" },
+    { "id": 26, "title": "Kids Sandals", "category": "kids", "price": 899, "image": "http://localhost:5000/images/Kids Sandals.jpg", "description": "Daily wear sandals" },
+    { "id": 27, "title": "Kids Cap", "category": "kids", "price": 399, "image": "http://localhost:5000/images/Kids Cap.jpg", "description": "Cute kids cap" },
+    { "id": 28, "title": "Kids Sweater", "category": "kids", "price": 1599, "image": "http://localhost:5000/images/Kids Sweater.jpg", "description": "Warm wool sweater" },
+    { "id": 29, "title": "Kids Shorts", "category": "kids", "price": 699, "image": "http://localhost:5000/images/Kids Shorts.jpg", "description": "Comfortable shorts" },
+    { "id": 30, "title": "Kids School Bag", "category": "kids", "price": 1799, "image": "http://localhost:5000/images/Kids School Bag.jpg", "description": "Spacious school bag" }
+  ]
+}
